@@ -1,0 +1,21 @@
+﻿<Window x:Class="LineUp.PomodoroWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PruebaWpf"
+        mc:Ignorable="d"
+        Title="Organizer" Height="650" Width="893"
+        Background="#6b7958"
+        Loaded="OnLoadPomodoro"
+        
+        >
+    <Grid>
+        <Label Name="TimerNumber" FontFamily="Arial" Foreground="White" Content="00:00" HorizontalAlignment="Center" Margin="0,301,0,0" VerticalAlignment="Top" RenderTransformOrigin="-3.709,0.296"/>
+        <Button FontFamily="Arial" Foreground="AliceBlue" Width="108" Height="30" Margin="98,491,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Click="Button_Click" Content="Back"></Button>
+        <Button FontFamily="Arial" Foreground="AliceBlue" Width="108" Height="30" Margin="717,85,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Click="Button_Click" Content="Music"></Button>
+        <Button FontFamily="Arial" Foreground="AliceBlue" Width="108" Height="30" Margin="0,491,0,0" HorizontalAlignment="Center" VerticalAlignment="Top" Click="Button_Click" Content="Pause"/>
+        <Image HorizontalAlignment="Left" Height="100" Margin="404,74,0,0" VerticalAlignment="Top" Width="100"/>
+        <Label Name ="BreakText" FontFamily="Arial" Foreground="White" Content="Break" HorizontalAlignment="Center" Margin="0,222,0,0" VerticalAlignment="Top" RenderTransformOrigin="-3.709,0.296"/>
+    </Grid>
+</Window>
